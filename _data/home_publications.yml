@@ -63,6 +63,8 @@
   links: 
     - label: "paper"
       url: "https://openreview.net/pdf?id=vayyDtdtWX"
+    - label: "code"
+      url: "https://github.com/zhuruishu0848/ViewMask-1-to-3"
 
 - title: 'On-Policy Distillation for Vision-Language Model Adaptation: An Effective Paradigm on Low-Quality Multimodal Data'
   authors: '**Hongyuan Zhang**<sup>+</sup>, Xianda Guo<sup>+</sup>, Yanlun Peng<sup>+</sup>, Qianlong Yang, Yubin Guo, Pinhan Fu, Mulin Chen, Xiaozhen Qiao, and Ping Luo'
