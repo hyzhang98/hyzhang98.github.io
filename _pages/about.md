@@ -21,7 +21,9 @@ My research interests include representation learning, multimodal understanding,
 
 <h2 id="news">News</h2>
 <div class="news-scroll" aria-label="News" markdown="1">
-- [Oct. 2026] One paper is accepted by IEEE Transactions on Multimedia. 
+- [Nov. 2026] One paper is accepted by IEEE TPAMI. 
+- [Nov. 2026] I'm awarded the Best Editor (2025) of Pattern Recognition. 
+- [Oct. 2026] One paper is accepted by IEEE TMM. 
 - [Sep. 2026] One paper is accepted by Information Fusion. 
 - [Aug. 2026] One paper is accepted by  Pattern Recognition.
 - [Aug. 2026] We will organize a Special Session on ICASSP 2027. 
@@ -32,20 +34,20 @@ My research interests include representation learning, multimodal understanding,
 - [Jun. 2026] One paper is accepted by Pattern Recognition. 
 - [May 2026] Four papers are accepted by ICML-2026. 
 - [Apr. 2026] One paper is accepted by TMLR. 
-- [Mar. 2026] One paper is accepted by TVCG. 
-- [Mar. 2026] One paper is accepted by TVCG. 
+- [Mar. 2026] One paper is accepted by IEEE TVCG. 
+- [Mar. 2026] One paper is accepted by IEEE TVCG. 
 - [Jan. 2026] One paper is accepted by CVPR-2026 and one paper is accepted by CVPR-2026 Findings. 
 - [Jan. 2026] Two papers are accepted by ICLR-2026. 
 - [Nov. 2025] Four papers (**oral * 2**) are accepted by AAAI-2026. 
 - [Sep. 2025] Two papers are accepted by NeurIPS-2025. 
 - [Jul. 2025] One paper is accepted by Pattern Recognition Letters.
-- [Jul. 2025] One paper is accepted by TITS.
-- [Jun. 2025] One paper is accepted by TPAMI.
-- [May 2025] One paper is accepted by TPAMI.
+- [Jul. 2025] One paper is accepted by IEEE TITS.
+- [Jun. 2025] One paper is accepted by IEEE TPAMI.
+- [May 2025] One paper is accepted by IEEE TPAMI.
 - [May 2025] One paper is accepted by ACL-2025 Findings.
 - [May 2025] One paper is accepted by ICML-2025.
 - [Feb. 2025] Two papers (**oral * 1**) are accepted by CVPR-2025.
-- [Dec. 2024] One paper is accepted by TNNLS.
+- [Dec. 2024] One paper is accepted by IEEE TNNLS.
 - [Dec. 2024] We will organize The 4th Anti-UAV Workshop & Challenge on CVPR-2025.
 - [Dec. 2024] Three papers are accepted by AAAI-2025.
 </div>

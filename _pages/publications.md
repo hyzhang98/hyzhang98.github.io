@@ -9,7 +9,8 @@ The full list of my papers can be found on my [Google Scholar](https://scholar.g
 
 (*: Corresponding authors; +: Equal contribution)
 
-- Mulin Chen, Chusheng Zeng, Bocheng Wang, **Hongyuan Zhang**, and Xuelong Li, "Global Variational Incomplete Multi-View Clustering," *IEEE Transactions Multimedia*, 2026.
+- Dongnuan Cai, Henghui Du, Chang Zhou, Xi Chen, Dan Guo, **Hongyuan Zhang**, Xuelong Li, and Di Hu, "Crab+: A Scalable and Unified Audio-Visual Scene Understanding Model with Explicit Cooperation," *IEEE Transactions on Pattern Analysis and Machine Intelligence (**<font color=red>T-PAMI </font>**)*, 2026.
+- Mulin Chen, Chusheng Zeng, Bocheng Wang, **Hongyuan Zhang**<sup>\*</sup>, and Xuelong Li, "Global Variational Incomplete Multi-View Clustering," *IEEE Transactions Multimedia*, 2026.
 - **Hongyuan Zhang**<sup>+</sup>, Xianda Guo<sup>+</sup>, Yanlun Peng<sup>+</sup>, Qianlong Yang, Yubin Guo, Pinhan Fu, Mulin Chen, Xiaozhen Qiao, and Ping Luo, "On-Policy Distillation for Vision-Language Model Adaptation: An Effective Paradigm on Low-Quality Multimodal Data," *Information Fusion*, 2026.
 - Yaxiong Li, Yifan Hou, Xiaozhen Qiao, Qing Zhou, **Hongyuan Zhang**, and Qisong Yang, "Reconstruction-Aware Token Merging for Efficient Human-Scene 3D Reconstruction," *Pattern Recognition*, 2026.
 - Yuheng Lei, Zhixuan Liang, **Hongyuan Zhang**, and Ping Luo, "VPWEM: Non-Markovian Visuomotor Policy with Working and Episodic Memory," *IEEE Robotics and Automation Letters (RAL)*, 2026.
