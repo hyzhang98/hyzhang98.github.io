@@ -22,6 +22,7 @@ My research interests include representation learning, multimodal understanding,
 <h2 id="news">News</h2>
 <div class="news-scroll" aria-label="News" markdown="1">
 - [Nov. 2026] One paper is accepted by IEEE TPAMI. 
+- [Nov. 2026] One paper is accepted by IEEE TPAMI. 
 - [Nov. 2026] I'm awarded the Best Editor (2025) of Pattern Recognition. 
 - [Oct. 2026] One paper is accepted by IEEE TMM. 
 - [Sep. 2026] One paper is accepted by Information Fusion. 

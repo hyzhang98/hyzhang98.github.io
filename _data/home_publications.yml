@@ -1,6 +1,13 @@
 # First/co-first and corresponding-author papers, in publications.md order.
 
-
+- title: "Multimodal Continual Learning with MLLMs from Multi-Scenario Perspectives"
+  authors: 'Kai Jiang, Siqi Huang, Xiangyu Chen, Jiawei Shao, **Hongyuan Zhang**<sup>*</sup>, Ping Luo, Xuelong Li<sup>*</sup>'
+  venue: 'IEEE Transactions on Pattern Analysis and Machine Intelligence (**<font color=red>T-PAMI </font>**)'
+  year: 2026
+  image: "images/MSVQA.png"
+  links: 
+    - label: 'paper'
+      url: 'https://arxiv.org/pdf/2511.18507'
 
 - title: 'Data Augmentation of Contrastive Learning is Estimating Positive-incentive Noise'
   authors: '**Hongyuan Zhang**, Yanchen Xu, Sida Huang, and Xuelong Li'
