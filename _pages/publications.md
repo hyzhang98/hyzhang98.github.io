@@ -9,6 +9,7 @@ The full list of my papers can be found on my [Google Scholar](https://scholar.g
 
 (*: Corresponding authors; +: Equal contribution)
 
+- Qianlong Yang, Xiaozhen Qiao, Ziheng Jiao, Yanlun Peng, Qian Zhou, \textbf{Hongyuan Zhang}<sup>\*</sup>, and Xianda Guo<sup>\*</sup>, "DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs," in *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
 - Kai Jiang, Siqi Huang, Xiangyu Chen, Jiawei Shao, **Hongyuan Zhang**<sup>\*</sup>, Ping Luo, and Xuelong Li<sup>\*</sup>, "Multimodal Continual Learning with MLLMs from Multi-scenario Perspectives," *IEEE Transactions on Pattern Analysis and Machine Intelligence (**<font color=red>T-PAMI</font>**)*, 2026.
 - Dongnuan Cai, Henghui Du, Chang Zhou, Xi Chen, Dan Guo, **Hongyuan Zhang**, Xuelong Li, and Di Hu, "Crab+: A Scalable and Unified Audio-Visual Scene Understanding Model with Explicit Cooperation," *IEEE Transactions on Pattern Analysis and Machine Intelligence (**<font color=red>T-PAMI</font>**)*, 2026.
 - Mulin Chen, Chusheng Zeng, Bocheng Wang, **Hongyuan Zhang**<sup>\*</sup>, and Xuelong Li, "Global Variational Incomplete Multi-View Clustering," *IEEE Transactions Multimedia*, 2026.
