@@ -21,6 +21,7 @@ My research interests include representation learning, multimodal understanding,
 
 <h2 id="news">News</h2>
 <div class="news-scroll" aria-label="News" markdown="1">
+- [Dec. 2026] One paper is accepted by Pattern Recognition. 
 - [Dec. 2026] One paper is accepted by AAAI 2027. 
 - [Nov. 2026] One paper is accepted by IEEE TPAMI. 
 - [Nov. 2026] One paper is accepted by IEEE TPAMI. 
