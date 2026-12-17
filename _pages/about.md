@@ -21,6 +21,9 @@ My research interests include representation learning, multimodal understanding,
 
 <h2 id="news">News</h2>
 <div class="news-scroll" aria-label="News" markdown="1">
+- [Dec. 2026] Fours papers are accepted by ICLR 2027. 
+- [Dec. 2026] I'm invited as an Area Chair of ACMMM 2027. 
+- [Dec. 2026] We will organize a Special Session on ICME 2027. 
 - [Dec. 2026] One paper is accepted by Pattern Recognition. 
 - [Dec. 2026] One paper is accepted by AAAI 2027. 
 - [Nov. 2026] One paper is accepted by IEEE TPAMI. 
@@ -31,7 +34,7 @@ My research interests include representation learning, multimodal understanding,
 - [Aug. 2026] One paper is accepted by  Pattern Recognition.
 - [Aug. 2026] We will organize a Special Session on ICASSP 2027. 
 - [Jul. 2026] One paper is accepted by IEEE RAL. 
-- [Jul. 2026] Invited as a Senior Program Committee (SPC) of AAAI 2027. 
+- [Jul. 2026] I'm invited as a Senior Program Committee (SPC) of AAAI 2027. 
 - [Jul. 2026] One paper is accepted by IEEE TIP. 
 - [Jul. 2026] Two papers are accepted by ACM MM 2026. 
 - [Jun. 2026] One paper is accepted by Pattern Recognition. 
@@ -58,8 +61,9 @@ My research interests include representation learning, multimodal understanding,
 
 # <b><font color=blue>Call for Papers</font></b>
 
+- - \[<font color=red>Ongoing</font>\] We are organizing a special session, **Beneficial Noise for Multimodal Understanding and Generation: Principles, Methods, and Applications**, on **ICME 2027** (CCF-B), where I'm the **Co-Chair**. Welcome to submit your manuscripts about noise and generative models to our special session. If you have any questions about our special session, please feel free to contact me (hyzhang98@gmail.com).
 - \[<font color=red>Ongoing</font>\] We are organizing a special session, **Generative Transmission for Distributed Intelligent Signal Processing based on Large Foundation Models and Beneficial Noise Models**, on **ICASSP 2027** (CCF-B), where I'm the **Co-Chair**. Welcome to submit your manuscripts about noise and generative models to our special session. If you have any questions about our special session, please feel free to contact me (hyzhang98@gmail.com).
-- \[<font color=red>Ongoing</font>\] We are organizing a special issue, **Beneficial Noise Processing in Multimodal Signal Processing**, on **Signal Processing** (Impact Factor = 3.6), where I'm the **Executive Guest Editor**. The homepage is [here](https://www.sciencedirect.com/special-issue/329018/beneficial-noise-processing-in-multimodal-signal-processing). Welcome to submit your manuscripts about noise to our special issue. If you have any questions about our special issues, please feel free to contact me (hyzhang98@gmail.com).
 - \[<font color=grey>Closed</font>\] We are organizing a special issue, **Beneficial Noise Learning**, on **Pattern Recognition** (Impact Factor > 7), where I'm the **Executive Guest Editor**. The homepage is [here](https://www.sciencedirect.com/special-issue/316469/beneficial-noise-learning). Welcome to submit your manuscripts about noise (such as diffusion models, flow-based models, adversarial models, noisy labels, uncertainty, label smoothing, etc.) to our special issue. If you have any questions about our special issues, please feel free to contact me (hyzhang98@gmail.com). 
 - \[<font color=grey>Closed</font>\] We are organizing a special issue, **Spatial Embodied Intelligence of Unmanned Systems in Open Urban Environments**, on **Pattern Recognition** (Impact Factor > 7), where I'm the **Executive Guest Editor**. The homepage is [here](https://www.sciencedirect.com/special-issue/326189/spatial-embodied-intelligence-of-unmanned-systems-in-open-urban-environments). Welcome to submit your manuscripts about Embodied AI to our special issue. If you have any questions about our special issues, please feel free to contact me (hyzhang98@gmail.com).
 - \[<font color=grey>Closed</font>\] We are organizing a special issue, **Positive Noise Learning**, on **Neurocomputing** (Impact Factor > 6), where I'm the **Executive Guest Editor**.The homepage is [here](https://www.sciencedirect.com/special-issue/325125/positive-noise-learning). Welcome to submit your manuscripts about noise (such as diffusion models, flow-based models, adversarial models, noisy labels, uncertainty, label smoothing, etc.) to our special issue. If you have any questions about our special issues, please feel free to contact me (hyzhang98@gmail.com).
+- \[<font color=grey>Closed</font>\] We are organizing a special issue, **Beneficial Noise Processing in Multimodal Signal Processing**, on **Signal Processing** (Impact Factor = 3.6), where I'm the **Executive Guest Editor**. The homepage is [here](https://www.sciencedirect.com/special-issue/329018/beneficial-noise-processing-in-multimodal-signal-processing). Welcome to submit your manuscripts about noise to our special issue. If you have any questions about our special issues, please feel free to contact me (hyzhang98@gmail.com).

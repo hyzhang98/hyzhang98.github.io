@@ -19,9 +19,11 @@ redirect_from:
 - **Associate Editor** of *Vicinagearth*
 
 ## Area Chair / Senior Program Committee Member of Conference
+- **Area Chair** of *ACM International Conference on Multimedia (ACMMM 27)*
 - **Senior Program Committee Member** of *AAAI Conference on Artificial Intelligence (AAAI 27)*
 
 ## Organizer / Chair of Conference / Workshop
+- **Chair** of Special Session on "*Beneficial Noise for Multimodal Understanding and Generation: Principles, Methods, and Applications*" on IEEE International Conference on Multimedia and Expo (**ICME 2027**)
 - **Co-Chair** of Special Session "*Generative Transmission for Distributed Intelligent Signal Processing based on Large Foundation Models and Beneficial Noise Models*" on IEEE International Conference on Acoustics, Speech, and Signal Processing (**ICASSP 2027**)
 - **Organizer** of **IEEE GLOBECOM** Workshop on AI Flow: Towards Ubiquitous Intelligence in the Era of Large Foundation Models
 - **Organizer** of The 4th Anti-UAV Workshop \& Challenge on **CVPR 2025**

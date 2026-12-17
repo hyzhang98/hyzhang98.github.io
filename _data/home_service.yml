@@ -7,10 +7,12 @@
     - text: "**Associate Editor** of *Neurocomputing*"
 - title: "Area Chair / Senior Program Committee Member"
   items:
+    - text: "**Area Chair** of ACM International Conference on Multimedia (ACMMM 27)"
     - text: "**Senior Program Committee Member (SPC)** of AAAI Conference on Artificial Intelligence (AAAI 27)"
 - title: "Organizer / Chair"
   items:
-    - text: "**Co-Chair** of the ICASSP 2027 Special Session on Generative Transmission for Distributed Intelligent Signal Processing"
+    - text: "**Chair** of the ICME 2027 Special Session on *Beneficial Noise for Multimodal Understanding and Generation: Principles, Methods, and Applications*"
+    - text: "**Co-Chair** of the ICASSP 2027 Special Session on *Generative Transmission for Distributed Intelligent Signal Processing*"
 - title: "Reviewer"
   items:
     - text: "ICML / ICLR / NeurIPS / CVPR / ICCV / ECCV / AAAI / AISTATS / SIGKDD / IJCAI / ACM MM / ICDM / ..."
